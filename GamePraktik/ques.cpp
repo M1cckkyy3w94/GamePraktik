@@ -18,9 +18,9 @@ using namespace chrono;
 
 int ques()
 {
-    system("chcp 1251>null"); // êîäèðîâêà Windows-1251
+    system("chcp 1251>null");
     srand(time(NULL));
-    cout << "\033[2J\033[1;1H"; // î÷èñòêà êîíñîëè
+    cout << "\033[2J\033[1;1H";
 
     cout << "\nÂÀØ ÂÈÁ²Ð - ÂÃÀÄÀÉ ÑËÎÂÎ\n\n";
 
@@ -38,9 +38,6 @@ int ques()
     file.close();
 
     int sizeAr = arr.size();
-    //for (int i = 0; i < sizeAr; i++) {
-    //    cout << arr[i] << endl;
-    //}
 
     char sim[100];
     int used[100];
