@@ -20,6 +20,7 @@ int spiv()
         return 0;
     }
 
+    int count = 0;
     const int riddle = 8, col=2;
     string arr[riddle][col]
     {

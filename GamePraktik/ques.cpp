@@ -94,7 +94,8 @@ int ques()
         cout << W;
 
         auto startWord = high_resolution_clock::now();
-        cout << B << "\n[1] Написати можливе слово\n[2] Дати підсказу\n[0] Закінчити гру\nВаш вибір: "<<W;
+        cout << B << "\n[1] Написати можливе слово\n[2] Дати підсказу\n\
+[0] Закінчити гру\nВаш вибір: "<<W;
 
         if (!(cin >> choice1)) {
             cin.clear();
